@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Boards exported from the app (may contain real project data)
+delivery-board-*.json
+
+# Local secrets
+.env
