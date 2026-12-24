@@ -35,23 +35,23 @@ Data stays in the browser you use. It doesn't sync between devices, and clearing
 ## Screenshots
 
 ### Board
-![Board view with four status columns](docs/screenshot-board.png)
+![Board view with four status columns](screenshot-board.png)
 
 ### Backlog
-![Backlog view with tasks grouped by sprint](docs/screenshot-backlog.png)
+![Backlog view with tasks grouped by sprint](screenshot-backlog.png)
 
 ### Summary
-![Summary view with sprint totals, project progress and tasks needing attention](docs/screenshot-summary.png)
+![Summary view with sprint totals, project progress and tasks needing attention](screenshot-summary.png)
 
 ## Project structure
 
 ```
 index.html            Page layout
-css/styles.css        Styles
-js/sample-data.js     Fictional sample data
-js/store.js           Loading, checking and saving data
-js/app.js             Views, forms and actions
-docs/                 Screenshots
+styles.css            Styles
+sample-data.js        Fictional sample data
+store.js              Loading, checking and saving data
+app.js                Views, forms and actions
+screenshot-*.png      Screenshots
 ```
 
 ## Roadmap
